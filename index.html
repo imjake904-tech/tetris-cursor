@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tetris</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game">
+    <h1 class="title">TETRIS</h1>
+
+    <div class="game-body">
+      <section class="board-column">
+        <canvas id="board" width="300" height="600"></canvas>
+      </section>
+
+      <aside class="sidebar">
+        <div class="stats">
+          <div class="stat-box stat-score">
+            <span class="stat-label">SCORE</span>
+            <span class="stat-value" id="score">0</span>
+          </div>
+          <div class="stat-box stat-level">
+            <span class="stat-label">LEVEL</span>
+            <span class="stat-value" id="level">1</span>
+          </div>
+          <div class="stat-box stat-lines">
+            <span class="stat-label">LINES</span>
+            <span class="stat-value" id="lines">0</span>
+          </div>
+        </div>
+
+        <div class="next-box">
+          <span class="next-label">NEXT</span>
+          <canvas id="next" width="120" height="120"></canvas>
+        </div>
+
+        <div class="controls">
+          <button id="startBtn" class="btn btn-start">START</button>
+          <button id="pauseBtn" class="btn btn-pause">PAUSE</button>
+        </div>
+
+        <section class="guide">
+          <h2 class="guide-title">HOW TO PLAY</h2>
+          <ul class="guide-list">
+            <li><span class="key">←</span><span class="key">→</span> Move</li>
+            <li><span class="key">↑</span> Rotate</li>
+            <li><span class="key">↓</span> Soft drop</li>
+            <li><span class="key">⎵</span> Hard drop</li>
+            <li><span class="key">P</span> Pause</li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
